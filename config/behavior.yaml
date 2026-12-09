@@ -26,7 +26,7 @@ showLoadingInterstitial: true
 address:
   # City and USPS state code pre-filled on an empty address form
   defaultCity: ""
-  defaultState: "REPLACE_ME: USPS state code, e.g. CO"
+  defaultState: "NC"
   # Shows a hint under the first street line
   showStreetAddressHint: false
   # What the address-not-found screen offers besides editing:
@@ -36,7 +36,7 @@ address:
   showAbbreviatedNotice: false
   # States to rank first in address autocomplete, separated by semicolons,
   # e.g. "CO", or "CO;WY" for more than one
-  autocompletePreferStates: "REPLACE_ME: e.g. CO"
+  autocompletePreferStates: "NC"
 
 checker:
   flow:

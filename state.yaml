@@ -9,17 +9,17 @@
 # on the state's backend connector and identity provider.
 
 # Lowercase state code. Set by scripts/init.sh; don't edit by hand.
-code: __STATE__
+code: nc
 
 identity:
   # Full state name, e.g. "Colorado"
-  name: "REPLACE_ME: state name"
+  name: "North Carolina"
   # Program name used in copy, e.g. "Summer EBT (SUN Bucks)"
-  programName: "REPLACE_ME: program name"
+  programName: "SUN Bucks"
   # Site name for page titles and link previews, e.g. "Colorado Summer EBT"
-  siteDisplayName: "REPLACE_ME: site name"
+  siteDisplayName: "North Carolina SUN Bucks"
   # Meta description for search results and link previews
-  portalMetadataDescription: "REPLACE_ME: one-sentence description of the portal"
+  portalMetadataDescription: "Check and manage SUN Bucks summer food benefits for your children in North Carolina."
 
 # Languages offered in the language selector: en = English, es = Español,
 # am = Amharic. Each language's copy changes go in content/, in a file named
@@ -28,19 +28,22 @@ supportedLanguages: [en, es]
 
 links:
   footer:
-    publicNotifications: https://example.com/replace-me/public-notifications
-    accessibility: https://example.com/replace-me/accessibility
-    privacyAndSecurity: https://example.com/replace-me/privacy
-    googleTranslateDisclaimer: https://example.com/replace-me/translate-disclaimer
-    about: https://example.com/replace-me/about
-    termsAndConditions: https://example.com/replace-me/terms
+    publicNotifications: https://www.ncdhhs.gov/assistance/notice-informing-individuals-about-nondiscrimination-and-accessibility-requirements
+    accessibility: https://www.nc.gov/accessibility
+    privacyAndSecurity: https://www.nc.gov/privacy
+    googleTranslateDisclaimer: https://www.ncdhhs.gov/ncdhhs-translation-disclaimer
+    about: https://www.ncdhhs.gov/about-dhhs
+    termsAndConditions: https://www.nc.gov/disclaimer-terms-use
   help:
-    faqs: https://example.com/replace-me/faqs
-    contactUs: https://example.com/replace-me/contact
+    # The SUN Bucks page is NCDHHS's question-and-answer page for the program
+    faqs: https://www.ncdhhs.gov/sunbucks
+    # NCDHHS has no SUN Bucks contact page; the SUN Bucks page lists the
+    # call center's number
+    contactUs: https://www.ncdhhs.gov/sunbucks
     # The state's main SEBT website; shown as-is on the maintenance page
-    sebtMainSite: https://example.com/replace-me
+    sebtMainSite: https://www.ncdhhs.gov/sunbucks
   external:
-    contactUsAssistance: https://example.com/replace-me/contact
+    contactUsAssistance: https://www.ncdhhs.gov/sunbucks
 
 # Utility classes for a few elements that tokens don't reach. The defaults
 # match the shared theme; change them only when a design calls for it.
